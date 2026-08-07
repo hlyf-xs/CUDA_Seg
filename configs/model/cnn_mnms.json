@@ -1,0 +1,11 @@
+{
+    "model": {
+        "name": "cnn",
+        "n_classes": 2,
+        "channels": 1
+    },
+    "optimizer": {
+        "name": "adam",
+        "lr": 0.001
+    }
+}

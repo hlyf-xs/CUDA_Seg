@@ -1,0 +1,17 @@
+{
+    "strategy": "dsa_gr",
+    "train_batch_size": 16,
+    "eval_batch_size": 16,
+    "epochs": 100,
+
+    "teacher_steps": 10,
+    "teacher_eta": 0.0,
+
+    "replay_start_timestep": 0,
+    "weight_replay_loss": true,
+
+    "lambda_con": 0.1,
+    "vgg_layer": "relu3_3",
+    "style_input_range": "minus_one_one",
+    "append_replay_in_strategy": true
+}

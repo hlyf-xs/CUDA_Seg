@@ -1,0 +1,7 @@
+{
+    "train_batch_size": 16,
+    "eval_batch_size": 16,
+    "epochs": 100,
+    "increasing_replay_size": false,
+    "replay_size": null
+}

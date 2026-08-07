@@ -1,0 +1,35 @@
+[
+    {
+        "domain_id": 0,
+        "classes": [0, 1, 2, 3],
+        "class_names": ["background", "class1", "class2", "class3"],
+        "train_data_dir": "./datasets/mnms_dataset/transunet_mnms/mnms/mnms_training_slices_VendorA/",
+        "test_data_dir": "./datasets/mnms_dataset/transunet_mnms/mnms/mnms_training_slices_VendorA_test/",
+        "split": "train",
+        "name": "Source_Domain",
+        "has_labels": true,
+        "dataset_type": "BaseDataSets"
+    },
+    {
+        "domain_id": 1,
+        "classes": [0, 1, 2, 3],
+        "class_names": ["background", "class1", "class2", "class3"],
+        "train_data_dir": "./datasets/mnms_dataset/transunet_mnms/mnms/mnms_training_slices_VendorB/",
+        "test_data_dir": "./datasets/mnms_dataset/transunet_mnms/mnms/mnms_training_slices_VendorB_test/",
+        "split": "train",
+        "name": "Target_Domain_1",
+        "has_labels": false,
+        "dataset_type": "BaseDataSets"
+    },
+    {
+        "domain_id": 2,
+        "classes": [0, 1, 2, 3],
+        "class_names": ["background", "class1", "class2", "class3"],
+        "train_data_dir": "./datasets/mnms_dataset/transunet_mnms/mnms/mnms_training_slices_VendorD/",
+        "test_data_dir": "./datasets/mnms_dataset/transunet_mnms/mnms/mnms_training_slices_VendorD_test/",
+        "split": "train",
+        "name": "Target_Domain_2",
+        "has_labels": false,
+        "dataset_type": "BaseDataSets"
+    }
+]
